@@ -1,5 +1,10 @@
 # consulting-pptx-skill
 
+> **この fork について**
+> このリポジトリは [carnot-tech/jinba-consulting-pptx-skill](https://github.com/carnot-tech/jinba-consulting-pptx-skill) の fork で、**MIT License の最終版（`1d62cd1`、タグ `mit-final`）で凍結**しています。元のリポジトリは [#47](https://github.com/carnot-tech/jinba-consulting-pptx-skill/pull/47)（2026-11-19）で PolyForm Noncommercial License 1.0.0 に変わりましたが、その変更とそれ以降の更新は取り込みません。この fork の内容は、すべて MIT License で公開された版です。
+>
+> This is a fork frozen at the last MIT-licensed version of the upstream repository (`1d62cd1`, tag `mit-final`). Upstream switched to the PolyForm Noncommercial License 1.0.0 in #47; that change and later upstream commits are intentionally not included.
+
 **AIに「まじ」なPowerPointを作らせるためのClaude Codeスキル。**
 AIワークフロープラットフォーム [Jinba](https://jinba.io/ja?utm_source=github&utm_medium=readme&utm_campaign=consulting-pptx-skill&utm_content=top_intro) を提供するメンバーにより作成されました。
 
@@ -168,4 +173,4 @@ Made by [Carnot AI](https://jinba.io/ja?utm_source=github&utm_medium=readme&utm_
 
 ## License
 
-コード・文書は [MIT License](LICENSE) です。MIT License には商標を使う権利は含まれません。「Carnot」「Carnot AI」「Jinba」とロゴの扱いは [TRADEMARK.md](TRADEMARK.md)（事実としての言及・クレジット行・リンクは自由、製品名・ロゴ・公式を装う表現・改変版への商標使用は要許可）に従ってください。
+コード・文書は [MIT License](LICENSE) です（元のリポジトリが PolyForm Noncommercial に変える前の版で凍結しています。冒頭の「この fork について」を参照）。MIT License には商標を使う権利は含まれません。「Carnot」「Carnot AI」「Jinba」とロゴの扱いは [TRADEMARK.md](TRADEMARK.md)（事実としての言及・クレジット行・リンクは自由、製品名・ロゴ・公式を装う表現・改変版への商標使用は要許可）に従ってください。
