@@ -39,7 +39,7 @@ HTML で仕上げ、「PPTX で」と言われたときだけ最後に1回 `html
 
 ## 本スキル使用の注釈
 
-裏表紙（b10）の出典行に「本資料は consulting-pptx-skill（github.com/carnot-tech/consulting-pptx-skill）で作成」が既定で入っている。ツール名を置けるのは最終ページの出典行だけで、他のページに出ると check_deck が FAIL にする。
+資料には本スキルの制作クレジットを入れない（裏表紙にも既定では入っていない）。ツール名は最終ページ以外に出ると check_deck が FAIL にする。
 
 ## スキルを育てる
 
