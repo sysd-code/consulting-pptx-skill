@@ -56,7 +56,7 @@ A Claude Code skill for generating boardroom-quality decks: a slide-design ruleb
 
 ```bash
 # 1. Claude Code のスキルフォルダに clone する（これだけで規約・パーツ集・機械チェックが使える）
-git clone https://github.com/carnot-tech/consulting-pptx-skill.git ~/.claude/skills/consulting-pptx-skill
+git clone https://github.com/sysd-code/consulting-pptx-skill.git ~/.claude/skills/consulting-pptx-skill
 
 # 2. PDF 化と実レンダリング検査に使う Chromium headless shell を入れる（Node.js が必要。Chromium 本体は入れない。ダウンロード約95MB）
 cd ~/.claude/skills/consulting-pptx-skill && npm run setup        # Linux（コンテナ・Pod）は npm run setup:linux（依存ライブラリも入れる。日本語フォントは別に入れる）
